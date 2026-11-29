@@ -1,3 +1,4 @@
+import ScrollEarthCanvas from "@/components/ScrollEarthCanvas";
 import Navbar from "@/components/Navbar";
 import Hero3D from "@/components/sections/Hero3D";
 import VideoShowcase from "@/components/sections/VideoShowcase";
@@ -9,6 +10,7 @@ import Footer from "@/components/sections/Footer";
 export default function Home() {
   return (
     <div className="min-h-screen bg-obsidian text-off-white">
+      <ScrollEarthCanvas />
       <Navbar />
       <main>
         <Hero3D />
