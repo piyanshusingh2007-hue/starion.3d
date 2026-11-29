@@ -166,7 +166,9 @@ export default function ScrollEarthCanvas() {
       const maxScroll = Math.max(document.documentElement.scrollHeight - vh, 1);
       const p = Math.min(Math.max(sy / maxScroll, 0), 1);
 
-      targetOpacity = Math.min(Math.max((sy - vh * 0.45) / (vh * 0.5), 0), 1);
+      const fadeIn = Math.min(Math.max((sy - vh * 0.45) / (vh * 0.5), 0), 1);
+      const fadeOut = 1 - Math.min(Math.max((p - 0.68) / 0.14, 0), 1);
+      targetOpacity = fadeIn * fadeOut;
 
       const isMobile = window.innerWidth < 768;
       const sweep = -Math.cos(p * Math.PI * 2.4);

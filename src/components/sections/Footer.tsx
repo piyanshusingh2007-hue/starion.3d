@@ -6,7 +6,7 @@ import { Mail, Lock, Send, Target } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/[0.06] bg-obsidian-2">
+    <footer className="relative z-10 bg-[#050507] border-t border-white/[0.06] bg-obsidian-2">
       <div className="mx-auto max-w-[1400px] px-6 md:px-12 py-16 lg:py-24">
         <div className="flex flex-col gap-10 md:flex-row md:items-start justify-between">
           <div className="flex flex-col gap-3">
