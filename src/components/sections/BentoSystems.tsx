@@ -176,7 +176,7 @@ function Chapter({ c, idx }: { c: any; idx: number }) {
             loop
             muted
             playsInline
-            preload="metadata"
+            preload="none"
             onError={(e) => {
               if (!e.currentTarget.src.endsWith("/videos/hero-ambient.mp4")) {
                 e.currentTarget.src = "/videos/hero-ambient.mp4";

@@ -26,7 +26,7 @@ function NexbotStage() {
       }));
     };
 
-    import("@splinetool/runtime").then(({ Application }) => {
+    const timer = setTimeout(() => import("@splinetool/runtime").then(({ Application }) => {
       if (cancelled || !canvasRef.current) return;
       try {
         app = new Application(canvasRef.current);
@@ -40,6 +40,7 @@ function NexbotStage() {
     });
 
     return () => {
+      clearTimeout(timer);
       cancelled = true;
       window.removeEventListener("pointermove", forwardPointer);
       try { if (app?.dispose) app.dispose(); } catch {}
