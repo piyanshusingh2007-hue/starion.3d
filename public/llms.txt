@@ -1,0 +1,15 @@
+# Starion AI
+> Invitation-only AI revenue infrastructure for vetted, high-leverage organizations.
+
+## Overview
+Starion AI replaces fragmented SaaS tools with private, custom-engineered autonomous revenue systems. Access is strictly limited to vetted partners who pass operational eligibility review (no public pricing).
+
+## The 4 Consolidated Architectures
+- **StarBot — Answer & Book:** 24/7 AI voice and web reception, intent qualification, direct calendar booking (Cal.com / Calendly), and automated no-show protection.
+- **StarPipeline — Find & Contact:** Autonomous AI SDR prospecting, verified buyer intelligence, and AI-optimized Meta & Google acquisition campaigns.
+- **StarFlow — Nurture & Automate:** End-to-end workflow orchestration, custom workflow automations, CRM triggers, and lifecycle email conversion sequences.
+- **Starion Core — Unified Revenue System:** Full-stack consolidation of StarBot, StarPipeline, and StarFlow into one custom CRM and real-time revenue data backbone.
+
+## Contact & Eligibility
+- Website: https://starion.site
+- Email: station@starion.site
