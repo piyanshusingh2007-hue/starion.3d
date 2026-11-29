@@ -22,7 +22,7 @@ export default function VideoShowcase() {
         loop
         muted
         playsInline
-        preload="metadata"
+        preload="none"
         poster="/images/starion-logo.JPG"
         className="absolute inset-0 w-full h-full object-cover md:object-contain opacity-90 brightness-125 contrast-105 md:translate-y-10 transform-gpu"
       >

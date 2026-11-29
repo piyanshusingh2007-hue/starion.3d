@@ -171,21 +171,7 @@ function Chapter({ c, idx }: { c: any; idx: number }) {
             idx % 2 === 1 ? "lg:order-2" : "lg:order-1"
           }`}
         >
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="none"
-            onError={(e) => {
-              if (!e.currentTarget.src.endsWith("/videos/hero-ambient.mp4")) {
-                e.currentTarget.src = "/videos/hero-ambient.mp4";
-              }
-            }}
-            className="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-screen"
-          >
-            <source src={c.video} type="video/mp4" />
-          </video>
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_65%_50%,rgba(56,189,248,0.12),transparent_60%)]" />
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_25%,#050507_92%)]" />
           <div className="relative z-10 w-full h-full">
             <System3DCanvas shape={c.shape} active={inView} />
