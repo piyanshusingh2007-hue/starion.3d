@@ -5,6 +5,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/" },
       { userAgent: ["GPTBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Google-Extended"], allow: "/" },
     ],
-    sitemap: "https://starion.site",
+    sitemap: "https://www.starion.site",
   };
 }

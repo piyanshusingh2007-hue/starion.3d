@@ -6,7 +6,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://starion.site"),
+  metadataBase: new URL("https://www.starion.site"),
   title: {
     default: "Starion AI — Private AI Revenue Infrastructure for Selected Partners",
     template: "%s | Starion AI",
@@ -24,14 +24,14 @@ export const metadata: Metadata = {
     "StarFlow",
     "Starion Core",
   ],
-  alternates: { canonical: "https://starion.site" },
+  alternates: { canonical: "https://www.starion.site" },
   icons: {
     icon: "/images/starion-logo.JPG",
     apple: "/images/starion-logo.JPG",
   },
   openGraph: {
     type: "website",
-    url: "https://starion.site",
+    url: "https://www.starion.site",
     siteName: "Starion AI",
     title: "Starion AI — Autonomous Revenue Systems for Selected Partners",
     description:
@@ -52,10 +52,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://starion.site",
+      "@id": "https://www.starion.site",
       name: "Starion AI",
-      url: "https://starion.site",
-      logo: "https://starion.site",
+      url: "https://www.starion.site",
+      logo: "https://www.starion.site",
       email: "station@starion.site",
       description:
         "Invitation-only AI revenue infrastructure engineering firm specializing in autonomous reception, outbound acquisition, and custom workflow automation.",
@@ -63,7 +63,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Starion Consolidated AI Architectures",
-      provider: { "@id": "https://starion.site" },
+      provider: { "@id": "https://www.starion.site" },
       serviceType: "Enterprise AI Revenue Infrastructure",
       hasOfferCatalog: {
         "@type": "OfferCatalog",

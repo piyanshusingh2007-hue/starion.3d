@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
     "Privacy Policy for Starion AI (starion.site) — how we protect visitor enquiries, eligibility dossiers, and client autonomous revenue infrastructure.",
-  alternates: { canonical: "https://starion.site" },
+  alternates: { canonical: "https://www.starion.site" },
 };
 
 const SECTIONS = [
