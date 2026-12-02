@@ -37,7 +37,7 @@ function NexbotStage() {
           window.addEventListener("pointermove", forwardPointer, { passive: true });
         }).catch(() => {});
       } catch {}
-    }), 800);
+    }), 50);
 
     return () => {
       clearTimeout(timer);
