@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://www.starion.site" },
   icons: {
-    icon: "/images/starion-logo.JPG",
-    apple: "/images/starion-logo.JPG",
+    icon: "/opengraph-image",
+    apple: "/opengraph-image",
   },
   openGraph: {
     type: "website",
@@ -36,13 +36,13 @@ export const metadata: Metadata = {
     title: "Starion AI — Autonomous Revenue Systems for Selected Partners",
     description:
       "Invitation-only AI infrastructure replacing fragmented tools with StarBot, StarPipeline, StarFlow, and Starion Core.",
-    images: [{ url: "/images/starion-logo.JPG", width: 1200, height: 630, alt: "Starion AI" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Starion AI" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Starion AI — Autonomous Revenue Systems",
     description: "Private AI revenue infrastructure for vetted partners.",
-    images: ["/images/starion-logo.JPG"],
+    images: ["/opengraph-image"],
   },
   robots: { index: true, follow: true },
 };
@@ -103,6 +103,12 @@ const jsonLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className="dark">
+      <head>
+        <link rel="preconnect" href="https://spline.design" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://spline.design" />
+        <link rel="preconnect" href="https://threejs.org" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://threejs.org" />
+      </head>
       <body className={`${inter.className} bg-[#050507] text-[#F5F5F7] antialiased selection:bg-cyan-400 selection:text-black`}>
         <script
           type="application/ld+json"
