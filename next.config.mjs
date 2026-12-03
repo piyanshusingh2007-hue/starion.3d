@@ -13,6 +13,13 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/about", destination: "/", permanent: true },
+      { source: "/about.html", destination: "/", permanent: true },
+      { source: "/index.html", destination: "/", permanent: true },
+      { source: "/starlead.html", destination: "/#systems", permanent: true },
+      { source: "/starads.html", destination: "/#systems", permanent: true },
+      { source: "/dental.html", destination: "/#systems", permanent: true },
+      { source: "/case-studies.html", destination: "/#systems", permanent: true },
+      { source: "/:slug.html", destination: "/", permanent: true },
       { source: "/services", destination: "/#systems", permanent: true },
       { source: "/solutions", destination: "/#systems", permanent: true },
       { source: "/pricing", destination: "/#eligibility", permanent: true },
