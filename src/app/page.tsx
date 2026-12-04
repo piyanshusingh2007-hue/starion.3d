@@ -1,3 +1,4 @@
+import Portal from "@/components/sections/Portal";
 import ScrollEarthCanvas from "@/components/ScrollEarthCanvas";
 import Navbar from "@/components/Navbar";
 import Hero3D from "@/components/sections/Hero3D";
