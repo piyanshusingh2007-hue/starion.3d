@@ -20,7 +20,6 @@ const nextConfig = {
       { source: "/dental.html", destination: "/#systems", permanent: true },
       { source: "/case-studies.html", destination: "/#systems", permanent: true },
       { source: "/:slug.html", destination: "/", permanent: true },
-      { source: "/services", destination: "/#systems", permanent: true },
       { source: "/solutions", destination: "/#systems", permanent: true },
       { source: "/pricing", destination: "/#eligibility", permanent: true },
       { source: "/contact", destination: "/#eligibility", permanent: true },

@@ -161,7 +161,7 @@ export default function BentoSystems() {
                       href="/services"
                       className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-black text-xs font-bold uppercase tracking-[0.16em] hover:bg-cyan-300 transition-colors"
                     >
-                      Request {c.title.split("—")[0].trim()} <ArrowUpRight className="w-4 h-4" />
+                      Start for Free <ArrowUpRight className="w-4 h-4" />
                     </a>
                   </div>
                 </motion.div>
