@@ -44,7 +44,7 @@ export default function Footer() {
                   Private inquiries only
                 </div>
                 <div className="mt-0.5 text-[10px] leading-5 text-dim">
-                  Access is granted on operational merit.
+                  Instant autonomous provisioning.
                 </div>
               </div>
             </div>
@@ -52,10 +52,10 @@ export default function Footer() {
               <Send className="mt-0.5 h-3.5 w-3.5 shrink-0" />
               <div>
                 <div className="text-sm font-medium text-[#F5F5F7]">
-                  Submit an Eligibility Dossier
+                  Deploy Your AI Systems
                 </div>
                 <div className="mt-0.5 text-[10px] leading-5 text-dim">
-                  Reserved for vetted partners.
+                  100% free custom build · $200/mo platform fee.
                 </div>
               </div>
             </div>
@@ -65,7 +65,7 @@ export default function Footer() {
         <div className="mt-16 pt-10 border-t border-white/[0.06] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[10px] uppercase tracking-[0.25em] text-faint">
           <span>{BRAND.copyright}</span>
           <span className="hidden sm:block">
-            Starion AI · Selective Partner Access
+            Starion AI · Autonomous Revenue Infrastructure
           </span>
         </div>
       </div>

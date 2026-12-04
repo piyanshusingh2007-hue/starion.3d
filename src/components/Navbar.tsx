@@ -36,7 +36,7 @@ export default function Navbar() {
             The 4 Systems
           </a>
           <a href="/services" className="hover:text-white transition-colors">
-            Eligibility Protocol
+            All 10 Systems
           </a>
         </nav>
 

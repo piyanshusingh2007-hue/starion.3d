@@ -6,7 +6,7 @@
 
 export const BRAND = {
   name: "STARION",
-  tagline: "Selective Partner Access",
+  tagline: "Autonomous Revenue Infrastructure",
   description: "Private AI revenue infrastructure for high-leverage businesses.",
   inquiryEmail: "station@starion.site",
   copyright: `© ${new Date().getFullYear()} Starion AI. All rights reserved.`,
@@ -15,7 +15,7 @@ export const BRAND = {
 export const NAV_LINKS = [
   { label: "Architecture", href: "#architecture" },
   { label: "The 4 Systems", href: "#systems" },
-  { label: "Eligibility Protocol", href: "/services" },
+  { label: "All 10 Systems", href: "/services" },
 ] as const;
 
 export const NAV_CTA = {
@@ -24,10 +24,10 @@ export const NAV_CTA = {
 } as const;
 
 export const HERO = {
-  eyebrow: "INVITATION-ONLY AI REVENUE INFRASTRUCTURE",
+  eyebrow: "AUTONOMOUS AI REVENUE INFRASTRUCTURE",
   headline: "Autonomous Revenue Systems for Selected Partners.",
   subheadline:
-    "We engineer private AI infrastructure for high-leverage businesses. Access is strictly limited to vetted partners who meet our operational eligibility criteria.",
+    "We engineer private AI infrastructure for high-leverage businesses. Deploy custom-engineered AI reception, outbound acquisition, cart recovery, and workflow automation for free.",
   primaryCta: { label: "Start for Free", href: "/services" },
   secondaryCta: { label: "Explore the 4 Systems", href: "#systems" },
   splineSceneUrl: "https://prod.spline.design/Rrkb54v46f08XJBY/scene.splinecode",
@@ -104,6 +104,6 @@ export const ELIGIBILITY = {
   eyebrow: "ELIGIBILITY PROTOCOL",
   headline: "Partners Are Selected. Not Sold To.",
   subtext:
-    "Access is granted on operational merit. Tell us how your business earns and where it leaks — we will privately assess fit. No public pricing. No sales theater.",
+    "Instant autonomous provisioning. Tell us how your business earns and where it leaks — we will privately assess fit. No public pricing. No sales theater.",
   note: "Your dossier is reviewed privately by the Starion team. Submission does not guarantee selection.",
 } as const;

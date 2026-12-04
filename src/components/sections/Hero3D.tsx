@@ -107,7 +107,7 @@ export default function Hero3D() {
             </GlowButton>
           </div>
           <div className="mt-10 text-[10px] font-bold tracking-[0.35em] uppercase text-zinc-500">
-            NO PUBLIC PRICING · PRIVATE COHORT ACCESS
+            100% FREE CUSTOM DEPLOYMENT · INSTANT ACCESS
           </div>
         </div>
       </motion.div>

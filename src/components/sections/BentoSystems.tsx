@@ -95,7 +95,7 @@ export default function BentoSystems() {
           Four Systems. Engineered for Total Operational Leverage.
         </h2>
         <p className="text-zinc-400 text-base md:text-lg leading-relaxed max-w-2xl">
-          Every Starion deployment replaces fragmented tools with autonomous infrastructure—tailored privately for selected partners.
+          Every Starion deployment replaces fragmented tools with autonomous infrastructure—custom-engineered and deployed automatically for your business.
         </p>
       </div>
 

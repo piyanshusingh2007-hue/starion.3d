@@ -44,7 +44,7 @@ export default function Image() {
               color: "#67e8f9",
             }}
           >
-            INVITATION-ONLY AI REVENUE INFRASTRUCTURE
+            AUTONOMOUS AI REVENUE INFRASTRUCTURE
           </span>
           <div style={{ fontSize: "64px", fontWeight: 300, lineHeight: 1.08, letterSpacing: "-0.02em" }}>
             Autonomous Revenue Systems for Selected Partners.

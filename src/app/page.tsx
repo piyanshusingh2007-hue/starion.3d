@@ -22,7 +22,7 @@ export default function Home() {
         <section id="eligibility" className="py-32 px-6 relative z-30 bg-[#050507]">
           <div className="max-w-4xl mx-auto text-center border border-zinc-800 rounded-3xl p-12 bg-[#0a0a0a] shadow-2xl">
             <span className="text-xs font-mono font-bold tracking-[0.28em] uppercase text-cyan-400 mb-6 block">
-              Selective Partner Protocol
+              Instant Autonomous Deployment
             </span>
             <h2 className="text-4xl md:text-5xl font-light text-white mb-6 tracking-tight">
               Deploy Your Autonomous Systems.

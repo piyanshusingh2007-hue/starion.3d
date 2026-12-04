@@ -18,7 +18,7 @@ export default function EligibilityPortal() {
         <div className="mb-10">
           <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs tracking-[0.2em] uppercase bg-white/[0.05] border border-white/[0.1] text-zinc-300 mb-4">
             <ShieldCheck className="w-3.5 h-3.5 text-cyan-400" />
-            Selective Partner Protocol
+            Instant Autonomous Deployment
           </span>
           <h2 className="text-3xl md:text-5xl font-light tracking-tight text-white mb-3">
             Submit Your Details.
