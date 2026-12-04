@@ -67,7 +67,7 @@ export default function Portal() {
     
     try {
       // 1. Send to n8n Master Router
-      const N8N_URL = "https://deferred-matching-jump.ngrok-free.dev/webhook/free-service-request"; 
+      const N8N_URL = "YOUR_CURRENT_NGROK_URL_HERE"; 
       
       const payload = {
         body: {
