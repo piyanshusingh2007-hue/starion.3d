@@ -15,12 +15,12 @@ export const BRAND = {
 export const NAV_LINKS = [
   { label: "Architecture", href: "#architecture" },
   { label: "The 4 Systems", href: "#systems" },
-  { label: "Eligibility Protocol", href: "#eligibility" },
+  { label: "Eligibility Protocol", href: "/services" },
 ] as const;
 
 export const NAV_CTA = {
   label: "Request Eligibility Review",
-  href: "#eligibility",
+  href: "/services",
 } as const;
 
 export const HERO = {
@@ -28,7 +28,7 @@ export const HERO = {
   headline: "Autonomous Revenue Systems for Selected Partners.",
   subheadline:
     "We engineer private AI infrastructure for high-leverage businesses. Access is strictly limited to vetted partners who meet our operational eligibility criteria.",
-  primaryCta: { label: "Apply for Eligibility", href: "#eligibility" },
+  primaryCta: { label: "Start for Free", href: "/services" },
   secondaryCta: { label: "Explore the 4 Systems", href: "#systems" },
   splineSceneUrl: "https://prod.spline.design/Rrkb54v46f08XJBY/scene.splinecode",
 } as const;

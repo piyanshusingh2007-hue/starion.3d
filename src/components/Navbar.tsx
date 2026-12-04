@@ -35,16 +35,16 @@ export default function Navbar() {
           <a href="#systems" className="hover:text-white transition-colors">
             The 4 Systems
           </a>
-          <a href="#eligibility" className="hover:text-white transition-colors">
+          <a href="/services" className="hover:text-white transition-colors">
             Eligibility Protocol
           </a>
         </nav>
 
         <a
-          href="#eligibility"
+          href="/services"
           className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-[11px] font-semibold uppercase tracking-[0.18em] text-[#F5F5F7] bg-white/[0.04] border border-white/[0.14] hover:bg-white hover:text-black transition-all"
         >
-          Request Review
+          Start for Free
           <ArrowUpRight className="w-3.5 h-3.5" />
         </a>
       </div>

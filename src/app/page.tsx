@@ -12,7 +12,7 @@ export default function Home() {
     <div className="min-h-screen bg-[#050507] text-[#F5F5F7] font-sans antialiased overflow-x-hidden">
       <ScrollEarthCanvas />
       <Navbar />
-      <main>
+      <main className="relative z-10">
         <Hero3D />
         <VideoShowcase />
         <BentoSystems />
