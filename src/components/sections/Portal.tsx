@@ -14,7 +14,7 @@ export default function Portal() {
     setStep(3);
     try {
       // THIS URL MUST BE YOUR PUBLIC N8N URL
-      const N8N_URL = "YOUR_NGROK_URL/webhook/free-service-request"; 
+      const N8N_URL = "https://deferred-matching-jump.ngrok-free.dev/webhook/free-service-request"; 
       
       await fetch(N8N_URL, {
         method: "POST",
