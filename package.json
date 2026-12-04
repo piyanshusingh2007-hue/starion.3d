@@ -11,6 +11,7 @@
   "dependencies": {
     "@splinetool/react-spline": "4.2.0",
     "@splinetool/runtime": "2.0.225",
+    "@stripe/stripe-js": "^10.5.0",
     "@types/node": "^22.13.4",
     "@types/react": "^19.0.8",
     "@types/react-dom": "^19.0.3",
@@ -23,6 +24,7 @@
     "next": "^15.1.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "stripe": "^23.2.0",
     "tailwindcss": "4.3.5",
     "three": "^0.187.0",
     "typescript": "^5.7.3"
@@ -33,5 +35,19 @@
     "eslint": "^9.32.0",
     "eslint-config-next": "16.4.6",
     "postcss": "8.5.34"
-  }
+  },
+  "description": "",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/piyanshusingh2007-hue/starion.3d.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/piyanshusingh2007-hue/starion.3d/issues"
+  },
+  "homepage": "https://github.com/piyanshusingh2007-hue/starion.3d#readme"
 }
