@@ -104,10 +104,7 @@ export default function VoiceDemo() {
         return;
       }
       setStatus("connecting");
-      if (navigator.mediaDevices?.getUserMedia) {
-        const s = await navigator.mediaDevices.getUserMedia({ audio: true });
-        s.getTracks().forEach((t) => t.stop());
-      }
+
       if (!w.getState?.().isInitialized) {
         await w.init?.();
       }
