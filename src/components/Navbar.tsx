@@ -29,22 +29,19 @@ export default function Navbar() {
         </a>
 
         <nav className="hidden md:flex items-center gap-10 text-[11px] font-medium uppercase tracking-[0.22em] text-zinc-400">
-          <a href="#architecture" className="hover:text-white transition-colors">
-            Architecture
+          <a href="#voice-demo" className="hover:text-white transition-colors">
+            Live Demo
           </a>
-          <a href="#systems" className="hover:text-white transition-colors">
-            The 4 Systems
-          </a>
-          <a href="/services" className="hover:text-white transition-colors">
-            All 10 Systems
+          <a href="#eligibility" className="hover:text-white transition-colors">
+            Apply Now
           </a>
         </nav>
 
         <a
-          href="/services"
+          href="#eligibility"
           className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-[11px] font-semibold uppercase tracking-[0.18em] text-[#F5F5F7] bg-white/[0.04] border border-white/[0.14] hover:bg-white hover:text-black transition-all"
         >
-          Start for Free
+          Submit Your Details
           <ArrowUpRight className="w-3.5 h-3.5" />
         </a>
       </div>

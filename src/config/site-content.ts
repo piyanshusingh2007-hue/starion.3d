@@ -15,12 +15,12 @@ export const BRAND = {
 export const NAV_LINKS = [
   { label: "Architecture", href: "#architecture" },
   { label: "The 4 Systems", href: "#systems" },
-  { label: "All 10 Systems", href: "/services" },
+  { label: "Submit Your Details", href: "#eligibility" },
 ] as const;
 
 export const NAV_CTA = {
-  label: "Request Eligibility Review",
-  href: "/services",
+  label: "Submit Your Details",
+  href: "#eligibility",
 } as const;
 
 export const HERO = {
@@ -28,7 +28,7 @@ export const HERO = {
   headline: "Autonomous Revenue Systems for Selected Partners.",
   subheadline:
     "We engineer private AI infrastructure for high-leverage businesses. Deploy custom-engineered AI reception, outbound acquisition, cart recovery, and workflow automation for free.",
-  primaryCta: { label: "Start for Free", href: "/services" },
+  primaryCta: { label: "Submit Your Details", href: "#eligibility" },
   secondaryCta: { label: "Explore the 4 Systems", href: "#systems" },
   splineSceneUrl: "https://prod.spline.design/Rrkb54v46f08XJBY/scene.splinecode",
 } as const;
