@@ -90,6 +90,7 @@ export default function VoiceDemo() {
   }, []);
 
   const handleManualAction = async () => {
+    if (status === "loading" || status === "connecting") return;
     setErrorMsg(null);
     const w = window.DograhWidget;
     if (!w) {
@@ -103,6 +104,10 @@ export default function VoiceDemo() {
         return;
       }
       setStatus("connecting");
+      if (navigator.mediaDevices?.getUserMedia) {
+        const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+        s.getTracks().forEach((t) => t.stop());
+      }
       if (!w.getState?.().isInitialized) {
         await w.init?.();
       }
@@ -283,6 +288,7 @@ export default function VoiceDemo() {
                     </div>
                     <button
                       type="button"
+                      disabled={status === "loading" || status === "connecting"}
                       onClick={handleManualAction}
                       className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-cyan-400 text-black font-bold text-xs uppercase tracking-widest hover:bg-cyan-300 transition-colors cursor-pointer shadow-[0_0_32px_rgba(34,211,238,0.35)]"
                     >
