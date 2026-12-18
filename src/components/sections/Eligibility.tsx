@@ -3,6 +3,8 @@
 import React, { useState } from "react";
 import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 
+const FALLBACK_WEB3FORMS_KEY = "2be89897-8535-4d39-b2ce-1bbca837ee2b";
+
 export default function Eligibility() {
   const [name, setName] = useState("");
   const [website, setWebsite] = useState("");
@@ -11,6 +13,34 @@ export default function Eligibility() {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const submitViaWeb3Forms = async (accessKey: string) => {
+    const web3Res = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        access_key: accessKey,
+        subject: `Starion AI Voice Eligibility: ${website || name}`,
+        from_name: "Starion Partner Portal",
+        name,
+        website,
+        email,
+        phone,
+        source: "starion.site",
+        botcheck: false,
+      }),
+    });
+    const web3Data = (await web3Res.json().catch(() => ({}))) as {
+      success?: boolean;
+      message?: string;
+    };
+    if (!web3Res.ok || !web3Data.success) {
+      throw new Error(web3Data.message || "Unable to submit right now. Please try again.");
+    }
+  };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -30,16 +60,29 @@ export default function Eligibility() {
         }),
       });
 
-      const data = (await res.json()) as { success?: boolean; error?: string };
+      const data = (await res.json().catch(() => ({}))) as {
+        success?: boolean;
+        channel?: string;
+        web3Key?: string;
+        error?: string;
+      };
 
       if (!res.ok || !data.success) {
         setError(data.error || "Submission failed. Please try again.");
         return;
       }
 
+      if (data.channel === "client-web3forms") {
+        await submitViaWeb3Forms(data.web3Key || FALLBACK_WEB3FORMS_KEY);
+      }
+
       setSubmitted(true);
-    } catch {
-      setError("Network error while submitting. Please try again.");
+    } catch (err) {
+      const msg =
+        err instanceof Error
+          ? err.message
+          : "Network error while submitting. Please try again.";
+      setError(msg);
     } finally {
       setSubmitting(false);
     }

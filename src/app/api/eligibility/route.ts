@@ -56,79 +56,40 @@ export async function POST(req: NextRequest) {
     const n8nWebhookUrl = process.env.N8N_ELIGIBILITY_WEBHOOK_URL?.trim();
 
     if (n8nWebhookUrl) {
-      const n8nRes = await fetch(n8nWebhookUrl, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(leadPayload),
-        signal: AbortSignal.timeout(10000),
-      });
+      try {
+        const n8nRes = await fetch(n8nWebhookUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(leadPayload),
+          signal: AbortSignal.timeout(10000),
+        });
 
-      if (!n8nRes.ok) {
-        const text = await n8nRes.text().catch(() => "");
-        return NextResponse.json(
-          {
-            success: false,
-            error: `Webhook delivery failed (${n8nRes.status}). ${text.slice(0, 120)}`.trim(),
-          },
-          { status: 502, headers: CORS_HEADERS }
-        );
+        if (n8nRes.ok) {
+          return NextResponse.json(
+            {
+              success: true,
+              channel: "n8n",
+              message:
+                "Thank you! We'll contact you within 24 hours to schedule your free AI voice setup.",
+            },
+            { status: 200, headers: CORS_HEADERS }
+          );
+        }
+
+        console.error(`n8n webhook returned ${n8nRes.status}; falling back to Web3Forms.`);
+      } catch (n8nErr) {
+        console.error("n8n webhook request failed; falling back to Web3Forms:", n8nErr);
       }
-
-      return NextResponse.json(
-        {
-          success: true,
-          channel: "n8n",
-          message:
-            "Thank you! We'll contact you within 24 hours to schedule your free AI voice setup.",
-        },
-        { status: 200, headers: CORS_HEADERS }
-      );
     }
 
-    // Fallback to Web3Forms when N8N_ELIGIBILITY_WEBHOOK_URL is not yet configured
+    // Web3Forms free tier rejects server-side requests (HTTP 403), so signal the
+    // browser to submit directly to Web3Forms whenever n8n is unset or errored.
     const web3Key = process.env.WEB3FORMS_ACCESS_KEY?.trim() || FALLBACK_WEB3FORMS_KEY;
-    const web3Res = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify({
-        access_key: web3Key,
-        subject: `Starion AI Voice Eligibility: ${leadPayload.clinic_name}`,
-        from_name: "Starion Partner Portal",
-        name,
-        email,
-        phone,
-        website,
-        niche,
-        source,
-        botcheck: false,
-      }),
-      signal: AbortSignal.timeout(10000),
-    });
-
-    const web3Data = (await web3Res.json().catch(() => ({}))) as {
-      success?: boolean;
-      message?: string;
-    };
-
-    if (!web3Res.ok || !web3Data.success) {
-      return NextResponse.json(
-        {
-          success: false,
-          error: web3Data.message || "Unable to submit right now. Please try again.",
-        },
-        { status: 502, headers: CORS_HEADERS }
-      );
-    }
-
     return NextResponse.json(
       {
         success: true,
-        channel: "web3forms",
-        message:
-          "Thank you! We'll contact you within 24 hours to schedule your free AI voice setup.",
+        channel: "client-web3forms",
+        web3Key,
       },
       { status: 200, headers: CORS_HEADERS }
     );
